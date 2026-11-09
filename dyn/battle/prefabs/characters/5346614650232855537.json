@@ -25,17 +25,17 @@
   },
   "_attack": {
     "m_FileID": 0,
-    "m_PathID": -2754146425534260239
+    "m_PathID": 4666730375163698161
   },
   "_attackTrigger": {
     "m_FileID": 0,
-    "m_PathID": 1288477605330836465
+    "m_PathID": 336496435875830769
   },
   "_hideUIAttackRange": 0,
   "_updateAttackRangeExtendByAttributeDirty": 0,
   "_rangeToShow": {
     "m_FileID": 0,
-    "m_PathID": 6860372279050722289
+    "m_PathID": 8635438137033251825
   },
   "_extraRangesToShow": [],
   "_generalAbilities": [

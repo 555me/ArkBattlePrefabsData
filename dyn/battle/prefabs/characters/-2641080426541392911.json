@@ -16,11 +16,11 @@
   "_modes": [
     {
       "m_FileID": 0,
-      "m_PathID": -3062924926588789775
+      "m_PathID": -4429003202336433167
     },
     {
       "m_FileID": 0,
-      "m_PathID": -4429003202336433167
+      "m_PathID": 6188005441996872689
     },
     {
       "m_FileID": 0,
@@ -109,7 +109,7 @@
     "m_FileID": 0,
     "m_PathID": -3632753911820428303
   },
-  "_startEffect": "",
+  "_startEffect": "phenxi_birth_01",
   "_deadEffect": "",
   "_playStartVocal": 1,
   "_showDeadTweenColor": 1,
