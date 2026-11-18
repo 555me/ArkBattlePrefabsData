@@ -10042,7 +10042,7 @@
   "-1347564241671964465": {
     "container": "dyn/battle/prefabs/enemies/enemy_9029_acfnc.prefab",
     "pathId": "-1347564241671964465",
-    "size": "308"
+    "size": "312"
   },
   "-1347568751965422387": {
     "container": "dyn/battle/prefabs/characters/char_4236_tmslot.prefab",
@@ -238272,7 +238272,7 @@
   "1108261894658585685": {
     "container": "dyn/battle/prefabs/enemies/enemy_9029_acfnc_2.prefab",
     "pathId": "1108261894658585685",
-    "size": "308"
+    "size": "312"
   },
   "1108356838515562799": {
     "container": "dyn/battle/prefabs/enemies/enemy_5006_hymtfd.prefab",

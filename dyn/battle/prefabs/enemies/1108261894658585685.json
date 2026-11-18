@@ -26,11 +26,13 @@
     {
       "attributes": {
         "abnormalFlags": [
-          13,
+          22,
           3,
           8
         ],
-        "abnormalImmunes": [],
+        "abnormalImmunes": [
+          44
+        ],
         "abnormalAntis": [],
         "abnormalCombos": [],
         "abnormalComboImmunes": [],
