@@ -29,12 +29,16 @@
     "m_FileID": 0,
     "m_PathID": 0
   },
+  "_unitHudOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
   "_effectTransform": {
     "m_FileID": 0,
     "m_PathID": 1455007498019469444
   },
   "_shadow": {
-    "m_FileID": 9,
+    "m_FileID": 7,
     "m_PathID": -8463216380206801184
   },
   "_defaultBodyColor": {

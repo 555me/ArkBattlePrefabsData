@@ -45,5 +45,12 @@
   "_excludeEnemyInRootTileAtFirst": "",
   "_fetchHost": 0,
   "_onlyBlockedTargets": 1,
-  "_withoutSecondaryFilter": 1
+  "_withoutSecondaryFilter": 1,
+  "_showRangeInDisplay": 0,
+  "_onlyHostOrTokenRangeEffectIfExist": 0,
+  "_alwaysIncludeMyTile": 0,
+  "_myTileRange": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
 }

@@ -45,6 +45,7 @@
     "containSomeAbnormalFlags": 0,
     "excludeAbnormalFlag": 0,
     "containAbnormalFlag": 0,
+    "excludedBuffKeys": [],
     "purposeMask": 0,
     "professionMask": 767,
     "checkUnitType": 0,

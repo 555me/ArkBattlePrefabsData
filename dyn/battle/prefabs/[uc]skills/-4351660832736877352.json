@@ -66,6 +66,7 @@
   "_ignoreBlackList": 0,
   "_extraFilterTypeList": [],
   "_ignoreHitRange": 0,
+  "_checkTileHitRange": 0,
   "_excludeOwnerRootTile": 0,
   "_ownerRespawnSelfBuildCheckParams": {
     "ignoreBuildableType": 0

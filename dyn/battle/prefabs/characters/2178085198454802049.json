@@ -133,6 +133,7 @@
     "m_PathID": 7351294642090493569
   },
   "_ignoreOwnerFakeDeath": 0,
+  "_excludeUnbuildableTilesExceptOwner": 0,
   "_tileLoopEffectKey": "thumpy_skill_02_trap_01",
   "_tileStartEffectKey": "thumpy_skill_02_trap_01_start",
   "_tileEndEffectKey": "thumpy_skill_02_trap_01_end",

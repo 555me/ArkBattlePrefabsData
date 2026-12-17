@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7816893167100769129
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 9054077595100407899
+  },
+  "m_Name": "",
+  "_selector": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "_metadata": {
+    "namedAsAlias": "SpawnToken",
+    "blackboardPrefix": ""
+  },
+  "_overrideSignalId": "",
+  "_interruptAbilityOnDetach": 1,
+  "_attachPassiveBuffsOnDummy": 1,
+  "_ignoreIfOwnerDead": 0,
+  "_forceAsDmgOrHealAbility": 0,
+  "_category": 4,
+  "_coolDownAbilityIndex": 0,
+  "_fixAffectingAbilityParam": 1,
+  "_alsoInterruptCurrentSubAbility": 0,
+  "_clearInternalCooldownWhenFinish": 1,
+  "_useEscaptime": 0,
+  "_abilities": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3380826670569501545
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5462600448463129751
+    }
+  ],
+  "_timeMode": 0,
+  "_updateCooldownAfterSubAbilitiesAttached": 1
+}

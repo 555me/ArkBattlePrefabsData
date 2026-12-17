@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7377566555261372081
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 8825083085497120218
+  },
+  "m_Name": "",
+  "_selectorGroup": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4522683722559846735
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3579278337811282255
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1826488598843554127
+    }
+  ],
+  "_sortAsSelectorOrder": 1,
+  "_postFilter": 4,
+  "_sortByTauntAtLast": 0,
+  "_limitTargetNum": 0,
+  "_maxNum": 1,
+  "_maxNumBlackboardKey": "max_target",
+  "_fixParentReset": 1,
+  "_excludedIdAtLast": 0,
+  "_excludedIds": [],
+  "_onlyResizeWhenFilter": 0,
+  "_passOnlyIfSatisfyAll": 0,
+  "_ignoreTargetFree": 0
+}

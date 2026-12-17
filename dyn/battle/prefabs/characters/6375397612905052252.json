@@ -38,5 +38,6 @@
   "_targetOptionHookedKeys": [],
   "_checkBuff": 1,
   "_buffKey": "necras_t_4[dragon]",
-  "_isExcluded": 0
+  "_isExcluded": 0,
+  "_checkInRange": 0
 }

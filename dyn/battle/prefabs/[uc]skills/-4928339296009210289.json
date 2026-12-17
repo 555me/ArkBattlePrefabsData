@@ -38,5 +38,6 @@
   "_targetOptionHookedKeys": [],
   "_checkBuff": 0,
   "_buffKey": "",
-  "_isExcluded": 0
+  "_isExcluded": 0,
+  "_checkInRange": 0
 }

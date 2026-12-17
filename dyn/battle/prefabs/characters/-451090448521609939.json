@@ -6,7 +6,7 @@
   "m_Enabled": 1,
   "m_Script": {
     "m_FileID": 1,
-    "m_PathID": 7080728813803358465
+    "m_PathID": 840206743537877183
   },
   "m_Name": "",
   "_targetSide": 2,
@@ -35,5 +35,7 @@
   "_checkUnitType": 0,
   "_unitTypeMask": 0,
   "_abilityInputTargetAsSortSource": 0,
-  "_targetOptionHookedKeys": []
+  "_targetOptionHookedKeys": [],
+  "_limitedMaxTargetNumToBlockedCnt": 0,
+  "_allowZeroBlockCntLimit": 0
 }

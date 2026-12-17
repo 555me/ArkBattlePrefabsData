@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2672928206910059338
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -3833491874178081355
+  },
+  "m_Name": "",
+  "_defaultPairs": [
+    {
+      "key": "modifier_custom_key",
+      "value": 0.0,
+      "valueStr": "renatu_s_1"
+    }
+  ]
+}
