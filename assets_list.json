@@ -110897,7 +110897,7 @@
   "-4865004405117646066": {
     "container": "dyn/battle/prefabs/enemies/enemy_10153_nsblon.prefab",
     "pathId": "-4865004405117646066",
-    "size": "776"
+    "size": "1000"
   },
   "-4865026695443263935": {
     "container": "dyn/battle/prefabs/enemies/enemy_2157_shadvr.prefab",
@@ -213157,7 +213157,7 @@
   "-8444526996329544023": {
     "container": "dyn/battle/prefabs/enemies/enemy_10153_nsblon_2.prefab",
     "pathId": "-8444526996329544023",
-    "size": "776"
+    "size": "1000"
   },
   "-8445124863177369211": {
     "container": "dyn/battle/prefabs/enemies/enemy_2036_syshop.prefab",
