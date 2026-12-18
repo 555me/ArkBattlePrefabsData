@@ -1,0 +1,81 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5095609219376169026
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 5390319429299248724
+  },
+  "m_Name": "",
+  "_bodyTransform": {
+    "m_FileID": 0,
+    "m_PathID": 6907646084243111870
+  },
+  "_animatorHooker": {
+    "m_FileID": 0,
+    "m_PathID": -1430927725229129794
+  },
+  "_overrideStartEffect": "",
+  "_overrideDeadEffect": "",
+  "_combat": {
+    "m_FileID": 0,
+    "m_PathID": 6259835852080463806
+  },
+  "_attack": {
+    "m_FileID": 0,
+    "m_PathID": -8354237623271243842
+  },
+  "_attackTrigger": {
+    "m_FileID": 0,
+    "m_PathID": -1460643534314422338
+  },
+  "_hideUIAttackRange": 0,
+  "_updateAttackRangeExtendByAttributeDirty": 0,
+  "_rangeToShow": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "_extraRangesToShow": [],
+  "_generalAbilities": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3822814107504066494
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8021611092924710978
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8612121334443688002
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3906046041617154114
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3405780187075854402
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1343913209267241026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3153720189640490942
+    }
+  ],
+  "_addIndexToSignalId": 1,
+  "_includeIndexZero": 1,
+  "_alwaysHideHp": {
+    "isDefined": 0,
+    "value": 0
+  },
+  "_alwaysHideSp": {
+    "isDefined": 0,
+    "value": 0
+  }
+}

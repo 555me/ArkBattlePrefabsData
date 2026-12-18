@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5095609219376169026
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -2632969505105631840
+  },
+  "m_Name": "",
+  "_excludeAnimKeys": [
+    "Born"
+  ],
+  "_replaceAnimPairs": [
+    {
+      "fromAnimKey": "Idle",
+      "toAnimKey": "Move_2_Loop"
+    },
+    {
+      "fromAnimKey": "Move",
+      "toAnimKey": "Move_2_Loop"
+    }
+  ],
+  "_disableSwitchSettings": []
+}

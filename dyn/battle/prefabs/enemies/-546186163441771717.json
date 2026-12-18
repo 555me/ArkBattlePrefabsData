@@ -33,6 +33,10 @@
     "m_FileID": 0,
     "m_PathID": 4199930680646228795
   },
+  "_unitHudOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
   "_effectTransform": {
     "m_FileID": 0,
     "m_PathID": 7563851277136616251

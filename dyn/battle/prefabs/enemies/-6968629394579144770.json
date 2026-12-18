@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7957291809411579970
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -215856016818471014
+  },
+  "m_Name": "",
+  "_runActionOnEvent": 3,
+  "_actions": {
+    "SerializedState": "[{\"_ownerType\":\"TARGET\",\"_skillName\":\"RemoveControlSkill\",\"_isEnabled\":false,\"_checkSkillActive\":false,\"$type\":\"Torappu.Battle.Action.Nodes+SetEnemySkillEnabled\"}]",
+    "SerializedObjectReferences": []
+  },
+  "_onlyRunOnce": 0
+}

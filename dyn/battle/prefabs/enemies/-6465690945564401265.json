@@ -1,0 +1,121 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8791709249821433457
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 3800760148018415462
+  },
+  "m_Name": "",
+  "_selector": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "_metadata": {
+    "namedAsAlias": "",
+    "blackboardPrefix": ""
+  },
+  "_overrideSignalId": "",
+  "_interruptAbilityOnDetach": 1,
+  "_attachPassiveBuffsOnDummy": 1,
+  "_ignoreIfOwnerDead": 0,
+  "_forceAsDmgOrHealAbility": 0,
+  "_buffs": [
+    {
+      "attributes": {
+        "abnormalFlags": [],
+        "abnormalImmunes": [],
+        "abnormalAntis": [],
+        "abnormalCombos": [],
+        "abnormalComboImmunes": [],
+        "attributeModifiers": []
+      },
+      "buffKey": "dctpmg_phase_check",
+      "loadFromDB": 0,
+      "isDurableBuff": 1,
+      "isDamageMissable": 0,
+      "isSilenceable": 0,
+      "isStunnable": 0,
+      "isFreezable": 0,
+      "isLevitatable": 0,
+      "isGroundBoundable": 0,
+      "statusResistable": 2,
+      "templateKey": "dctpmg_phase_check",
+      "disableOverride": 0,
+      "overrideKey": "dctpmg_phase_check",
+      "overrideType": 1,
+      "maxStackCnt": 1,
+      "refreshRemainingTimeWhenStackMax": 0,
+      "clearAllStackCntWhenTimeUp": 0,
+      "maxValidStackCnt": -1,
+      "independentCharacterSource": 1,
+      "overrideEffectKey": "",
+      "overrideOnEventPriority": 0,
+      "onEventPriority": 0,
+      "audioSignal": "",
+      "lifeTimeType": 2,
+      "takeSnapshotWhenExtend": 0,
+      "durationKey": "duration",
+      "remainingTimeKey": "",
+      "lifeTime": 0.0,
+      "triggerLifeType": 2,
+      "triggerCnt": 0,
+      "triggerInterval": 0.1,
+      "waitFirstTriggerInterval": 1,
+      "firstTriggerInterval": -1.0,
+      "priority": -1,
+      "priorityBBKeys": [],
+      "stripBlackboardParamsWithBuffKey": 0,
+      "blackboard": [
+        {
+          "key": "want_to_be_phase",
+          "value": 0.0,
+          "valueStr": ""
+        },
+        {
+          "key": "curr_phase",
+          "value": 0.0,
+          "valueStr": ""
+        },
+        {
+          "key": "from_phase",
+          "value": -1.0,
+          "valueStr": ""
+        },
+        {
+          "key": "trans_phase",
+          "value": -1.0,
+          "valueStr": ""
+        },
+        {
+          "key": "phase_1_consumed",
+          "value": 0.0,
+          "valueStr": ""
+        },
+        {
+          "key": "last_phase_error",
+          "value": 0.0,
+          "valueStr": ""
+        },
+        {
+          "key": "phase_tick_interval",
+          "value": 0.1,
+          "valueStr": ""
+        },
+        {
+          "key": "phase_trans_timeout",
+          "value": 3.0,
+          "valueStr": ""
+        },
+        {
+          "key": "summon_finish_reason",
+          "value": 0.0,
+          "valueStr": ""
+        }
+      ],
+      "enableInitDirectionFromSource": 0
+    }
+  ]
+}

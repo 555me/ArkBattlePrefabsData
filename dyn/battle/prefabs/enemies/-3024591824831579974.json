@@ -1,0 +1,95 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1551152975046965434
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 1780168550854292806
+  },
+  "m_Name": "",
+  "_selector": {
+    "m_FileID": 0,
+    "m_PathID": 4100714695427225786
+  },
+  "_metadata": {
+    "namedAsAlias": "",
+    "blackboardPrefix": ""
+  },
+  "_overrideSignalId": "",
+  "_interruptAbilityOnDetach": 1,
+  "_attachPassiveBuffsOnDummy": 1,
+  "_ignoreIfOwnerDead": 0,
+  "_forceAsDmgOrHealAbility": 0,
+  "_waitForAttackEvent": 1,
+  "_interuptIfTargetDead": 0,
+  "_resetCdStrategy": 1,
+  "_selectTargetSource": 1,
+  "_selectTargetTiming": 0,
+  "_timeMode": 1,
+  "_alwaysIncludeTarget": 0,
+  "_allowNoTarget": 0,
+  "_animKey": "Skill",
+  "_endAnimKey": "",
+  "_downAnimKey": "",
+  "_downEndAnimKey": "",
+  "_upAnimKey": "",
+  "_upEndAnimKey": "",
+  "_cooldown": 0.0,
+  "_cooldownKey": "duration",
+  "_preDelay": 0.0,
+  "_escapeTime": 0.0,
+  "_faceToTarget": 0,
+  "_faceToDefault": 0,
+  "_faceToFront": 0,
+  "_faceToFirstCastTarget": 0,
+  "_checkFaceToFirstCastTargetDownAttack": 0,
+  "_forceFaceToDirection": 0,
+  "_activeBuffs": [],
+  "_maxAnimScale": 1.0,
+  "_onlyPlayEndAnimWhenIsLastAbility": 0,
+  "_ignorePalsyInterrupt": 1,
+  "_affectedBySlowDown": 1,
+  "_atkScale": 1.0,
+  "_atkScaleKey": "atk_scale",
+  "_attackType": 1,
+  "_elementDamageType": 0,
+  "_epDamageRatio": 0.0,
+  "_useDynamicAttackType": 0,
+  "_deliveryParaWhenReplaceActionNode": 0,
+  "_projectileKey": "projectile_enemy_10248_dctapm_arrow_rain",
+  "_mountPointType": 2,
+  "_useMountGroup": 0,
+  "_mountGroup": {
+    "loopType": 0,
+    "mountPoints": []
+  },
+  "_damageType": 1,
+  "_waitForProjectileInvalid": 0,
+  "_notClearProjectileWhenCastEnd": 0,
+  "_fireAttackFinishWhenProjectileInvalid": 0,
+  "_minPostDelayWhenProjectileInvalid": 0.0,
+  "_waitForAnimEndWhenProjectileInvalid": 0,
+  "_projectileDestination": 0,
+  "_extraDamageType": 0,
+  "_emitToInputPosWhenTargetIsInvalid": 0,
+  "_emitToInputRootTileWhenTargetIsInvalid": 0,
+  "_useCachedAtkOnly": 0,
+  "_transferSource": 0,
+  "_extraProjectileKeys": [],
+  "_fireCreateProjectileEvent": 0,
+  "_conditionalActions": [
+    {
+      "ownerValidator": {
+        "m_FileID": 0,
+        "m_PathID": -8046589980055570246
+      },
+      "actionEvent": 0,
+      "actions": {
+        "SerializedState": "[{\"_conditionNode\":{\"_targetType\":\"TARGET\",\"_buffKeys\":[\"dreamkeeper_mark\"],\"isAND\":true,\"_loadFromBlackboard\":false,\"_checkBuffSource\":false,\"_buffSourceType\":\"BUFF_SOURCE\",\"_checkSourceHost\":false,\"$type\":\"Torappu.Battle.Action.Nodes+CheckContainsBuff\"},\"_succeedNodes\":[{\"_blackboardKey\":\"doze_duration\",\"_blackboardSource\":\"CURRENT\",\"_keySource\":\"CONSTANT\",\"_keyTargetType\":\"TARGET\",\"_value\":0.0,\"_copyFromKey\":\"doze_duration_dreamer\",\"_assignString\":false,\"$type\":\"Torappu.Battle.Action.Nodes+AssignValueToBB\"}],\"_failNodes\":[{\"_blackboardKey\":\"doze_duration\",\"_blackboardSource\":\"CURRENT\",\"_keySource\":\"CONSTANT\",\"_keyTargetType\":\"TARGET\",\"_value\":0.0,\"_copyFromKey\":\"doze_duration_normal\",\"_assignString\":false,\"$type\":\"Torappu.Battle.Action.Nodes+AssignValueToBB\"}],\"$type\":\"Torappu.Battle.Action.Nodes+IfElse\"},{\"_buff\":{\"attributes\":{\"abnormalFlags\":[],\"abnormalImmunes\":[],\"abnormalAntis\":[],\"abnormalCombos\":[],\"abnormalComboImmunes\":[],\"attributeModifiers\":[]},\"buffKey\":\"dct_common_create_doze\",\"loadFromDB\":false,\"isDurableBuff\":false,\"isDamageMissable\":false,\"isSilenceable\":false,\"isStunnable\":false,\"isFreezable\":false,\"isLevitatable\":false,\"isGroundBoundable\":false,\"statusResistable\":\"AUTOMATIC\",\"templateKey\":\"dct_common_create_doze\",\"disableOverride\":false,\"overrideKey\":null,\"overrideType\":\"DEFAULT\",\"maxStackCnt\":1,\"refreshRemainingTimeWhenStackMax\":false,\"clearAllStackCntWhenTimeUp\":false,\"maxValidStackCnt\":-1,\"independentCharacterSource\":false,\"overrideEffectKey\":null,\"overrideOnEventPriority\":false,\"onEventPriority\":\"DEFAULT\",\"audioSignal\":null,\"lifeTimeType\":\"IMMEDIATELY\",\"takeSnapshotWhenExtend\":false,\"durationKey\":\"doze_duration\",\"remainingTimeKey\":null,\"lifeTime\":0.0,\"triggerLifeType\":\"IMMEDIATELY\",\"triggerCnt\":0,\"triggerInterval\":-1.0,\"waitFirstTriggerInterval\":true,\"firstTriggerInterval\":-1.0,\"priority\":-1,\"priorityBBKeys\":null,\"stripBlackboardParamsWithBuffKey\":false,\"blackboard\":[],\"enableInitDirectionFromSource\":false},\"_buffOwner\":\"TARGET\",\"_useSpecialBuffSource\":true,\"_specialBuffSource\":\"PROJECTILE_SOURCE\",\"_isDerivedBuff\":false,\"_finishDerivedBuffIfParentFinish\":false,\"_inherateSourceProjectileFromParentBuff\":false,\"_hookEffectKeyFromSourceProjectile\":false,\"$type\":\"Torappu.Battle.Action.Nodes+CreateBuffAllowAll\"}]",
+        "SerializedObjectReferences": []
+      }
+    }
+  ]
+}

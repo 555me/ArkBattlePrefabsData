@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7995244491757305790
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -215856016818471014
+  },
+  "m_Name": "",
+  "_runActionOnEvent": 2,
+  "_actions": {
+    "SerializedState": "[{\"_targetType\":\"TARGET\",\"_attributeType\":\"ATK\",\"_scaleVar\":\"\",\"_blackboardKey\":\"dctwch_deathrattle_atk_snapshot\",\"_useRawValue\":false,\"$type\":\"Torappu.Battle.Action.Nodes+AssignAttributeToBB\"}]",
+    "SerializedObjectReferences": []
+  },
+  "_onlyRunOnce": 0
+}
